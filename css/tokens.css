@@ -1,0 +1,59 @@
+:root {
+  /* Colors */
+
+  --clr-red-400: hsl(7, 99%, 70%);
+  --clr-yellow-500: hsl(51, 100%, 49%);
+
+  --clr-green-800: hsl(167, 40%, 24%);
+  --clr-green-500: hsl(167, 34%, 71%);
+  --clr-blue-800: hsl(198, 62%, 26%);
+  --clr-blue-400: hsl(198, 81%, 72%);
+
+  --clr-grey-950: hsl(212, 27%, 19%);
+  --clr-grey-600: hsl(213, 9%, 39%);
+  --clr-grey-550: hsl(232, 10%, 55%);
+  --clr-grey-400: hsl(210, 4%, 57%);
+  --clr-white: hsl(0, 100%, 100%);
+
+  /* Colors - semantic */
+  --clr-bg-body: var(--clr-white);
+  --clr-bg-button: var(--clr-yellow-400);
+  --clr-bg-white: var(--clr-white);
+
+  --clr-text-primary: var(--clr-grey-950);
+  --clr-text-secondary: var(--clr-grey-550);
+  --clr-text-green: var(--clr-green-800);
+  --clr-text-blue: var(--clr-blue-800);
+  --clr-text-white: var(--clr-white);
+
+  --clr-underline-primary: var(--clr-yellow-400);
+  --clr-underline-secondary: var(--clr-red-400);
+
+  --clr-bg-hover: var(--clr-blue-400);
+  --clr-text-hover: var(--clr-white);
+  --clr-social-hover: var(--clr-white);
+
+  /* Spacings */
+  --spacing-100: 1rem; /* 16px */
+  --spacing-150: 1.5rem; /* 24px */
+  --spacing-200: 2rem; /* 32px */
+  --spacing-300: 3rem; /* 48px */
+  --spacing-600: 6rem; /* 96px */
+
+  /* Fonts */
+  --ff-heading: "Fraunces", serif;
+  --ff-body: "Barlow", sans-serif;
+
+  --fs-base: 18px;
+
+  --fs-h1: clamp(2rem, 5vw, 2.8rem);
+  --fs-h2: clamp(2.5rem, 4vw, 3rem);
+  --fs-h3: clamp(1.5rem, 3vw, 1.6rem);
+  --fs-text: clamp(1.1rem, 1.5vw, 1.45rem);
+
+  --fw-bold: 700;
+  --fw-black: 900;
+
+  /* Border Radius */
+  --radius-lg: 1.5rem; /* 24px */
+}
