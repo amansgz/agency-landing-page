@@ -1,0 +1,132 @@
+/*  ================================
+    services.css 
+    ================================ */
+
+.service__title {
+  inline-size: 12ch;
+  text-align: center;
+}
+
+.service__text {
+  inline-size: 32ch;
+  text-align: center;
+}
+
+@media (min-width: 48rem) {
+  .service__title,
+  .service__text {
+    text-align: left;
+  }
+
+  .service__title {
+    inline-size: 15ch;
+  }
+
+  .service__text {
+    inline-size: 44ch;
+  }
+}
+
+.service__link {
+  position: relative; /* for underline made with ::after */
+  display: block;
+
+  inline-size: fit-content;
+  font-family: var(--ff-heading);
+  font-weight: var(--fw-black);
+  text-transform: uppercase;
+  color: var(--clr-text-primary);
+  transition: color 0.2s ease;
+
+  z-index: 10;
+}
+
+.service__link::after {
+  content: "";
+  position: absolute;
+
+  inset-block-end: -4px;
+  inset-inline-start: -8px;
+  inset-inline-end: -8px;
+
+  block-size: 10px;
+
+  border-radius: 12px;
+  transition: 0.3s ease;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* == Yellow variant == */
+.service__link--primary::after {
+  background-color: var(--clr-light-yellow);
+}
+
+/* Hover states */
+.service__link--primary:hover::after {
+  background-color: var(--clr-underline-primary);
+}
+
+/* Focus states */
+.service__link--primary:focus {
+  outline: none;
+  border-radius: 4px;
+}
+
+.service__link--primary:focus-visible {
+  outline: 2px solid var(--clr-underline-primary);
+  outline-offset: 8px;
+  border-radius: 4px;
+}
+
+.service__link--primary:focus-visible::after {
+  block-size: 10px;
+  background-color: var(--clr-underline-primary);
+}
+
+/* Active states */
+.service__link--primary:active {
+  transform: translateY(1px);
+  transition: transform 0.05s;
+}
+
+.service__link--primary:active::after {
+  transform: scaleX(0.95);
+}
+
+/* === Red variant === */
+.service__link--secondary::after {
+  background-color: var(--clr-light-red);
+}
+
+/* Hover states */
+.service__link--secondary:hover::after {
+  background-color: var(--clr-underline-secondary);
+}
+
+/* Focus states */
+.service__link--secondary:focus {
+  outline: none;
+  border-radius: 4px;
+}
+
+.service__link--secondary:focus-visible {
+  outline: 2px solid var(--clr-underline-secondary);
+  outline-offset: 8px;
+  border-radius: 4px;
+}
+
+.service__link--secondary:focus-visible::after {
+  block-size: 10px;
+  background-color: var(--clr-underline-secondary);
+}
+
+/* Active states */
+.service__link--secondary:active {
+  transform: translateY(1px);
+  transition: transform 0.05s;
+}
+
+.service__link--secondary:active::after {
+  transform: scaleX(0.95);
+}
