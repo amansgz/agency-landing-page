@@ -13,7 +13,11 @@
   --clr-grey-600: hsl(213, 9%, 39%);
   --clr-grey-550: hsl(232, 10%, 55%);
   --clr-grey-400: hsl(210, 4%, 57%);
-  --clr-white: hsl(0, 100%, 100%);
+  --clr-white: hsl(0, 0%, 98%);
+
+  /* Colors - Variations */
+  --clr-light-red: hsl(7, 99%, 90%);
+  --clr-light-yellow: hsl(51, 100%, 75%);
 
   /* Colors - semantic */
   --clr-bg-body: var(--clr-white);
@@ -26,7 +30,7 @@
   --clr-text-blue: var(--clr-blue-800);
   --clr-text-white: var(--clr-white);
 
-  --clr-underline-primary: var(--clr-yellow-400);
+  --clr-underline-primary: var(--clr-yellow-500);
   --clr-underline-secondary: var(--clr-red-400);
 
   --clr-bg-hover: var(--clr-blue-400);
@@ -47,8 +51,9 @@
   --fs-base: 18px;
 
   --fs-h1: clamp(2rem, 5vw, 2.8rem);
-  --fs-h2: clamp(2.5rem, 4vw, 3rem);
-  --fs-h3: clamp(1.5rem, 3vw, 1.6rem);
+  --fs-h2: clamp(1.8rem, 4vw, 2.3rem);
+  --fs-h3: clamp(1.6rem, 3vw, 2rem);
+  --fs-h4: clamp(1.5rem, 3vw, 1.6rem);
   --fs-text: clamp(1.1rem, 1.5vw, 1.45rem);
 
   --fw-bold: 700;
