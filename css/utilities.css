@@ -7,6 +7,19 @@
   text-align: center;
 }
 
+.text-green {
+  color: var(--clr-text-green);
+}
+
+.text-blue {
+  color: var(--clr-text-blue);
+}
+
+/* == Spacing === */
+.pb-300 {
+  padding-block: var(--spacing-300);
+}
+
 /* === Layout === */
 .col {
   display: flex;
@@ -65,5 +78,9 @@
 
   .md-justify-between {
     justify-content: space-between;
+  }
+
+  .md-align-left {
+    align-items: flex-start;
   }
 }
