@@ -1,0 +1,28 @@
+/*  ================================
+    hero.css 
+    ================================ */
+
+.hero {
+  background-image: url("../../assets/images/mobile/image-header.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-block-size: 100dvh;
+}
+
+.hero__content {
+  min-block-size: 100dvh;
+}
+
+.hero__title {
+  text-align: center;
+  letter-spacing: 0.3rem;
+  text-transform: uppercase;
+  color: var(--clr-text-white);
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    background-image: url("../../assets/images/desktop/image-header.jpg");
+  }
+}
