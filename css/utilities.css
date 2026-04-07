@@ -16,6 +16,10 @@
 }
 
 /* == Spacing === */
+.p-100 {
+  padding: var(--spacing-100);
+}
+
 .pb-300 {
   padding-block: var(--spacing-300);
 }

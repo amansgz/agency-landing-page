@@ -24,6 +24,7 @@
   --clr-bg-button: var(--clr-yellow-500);
   --clr-bg-white: var(--clr-white);
   --clr-bg-green: var(--clr-green-800);
+  --clr-bg-blue: var(--clr-blue-400);
   --clr-bg-footer: var(--clr-green-500);
 
   --clr-text-primary: var(--clr-grey-950);
@@ -34,6 +35,7 @@
 
   --clr-underline-primary: var(--clr-yellow-500);
   --clr-underline-secondary: var(--clr-red-400);
+  --clr-border-white: var(--clr-white);
 
   --clr-bg-hover: var(--clr-blue-400);
   --clr-text-hover: var(--clr-white);
