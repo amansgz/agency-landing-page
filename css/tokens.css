@@ -21,7 +21,7 @@
 
   /* Colors - semantic */
   --clr-bg-body: var(--clr-white);
-  --clr-bg-button: var(--clr-yellow-400);
+  --clr-bg-button: var(--clr-yellow-500);
   --clr-bg-white: var(--clr-white);
 
   --clr-text-primary: var(--clr-grey-950);
