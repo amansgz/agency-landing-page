@@ -1,1 +1,46 @@
-# Agency landing page
+# Frontend Mentor | Agency Landing Page solution
+
+This is a solution to the [Agency landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/sunnyside-agency-landing-page-7yVs3B6ef).
+
+## Table of contents
+
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+- [Author](#author)
+
+## Overview
+
+### The challenge
+
+Users should be able to:
+
+- View the optimal layout for the site depending on their device's screen size
+- See hover states for all interactive elements on the page
+
+### Screenshot
+
+<img src="./screenshots/desktop-screenshot.png" alt="Desktop screenshot for Agency landing page solution" style="border: 1px solid #d9dbdf;">
+
+### Links
+
+- Live Site URL: [https://amansgz.github.io/agency-landing-page](https://amansgz.github.io/agency-landing-page)
+- Solution URL: [https://www.frontendmentor.io/solutions/sunnyside-css-landing-page-PMCOptYZhX](https://www.frontendmentor.io/solutions/sunnyside-css-landing-page-PMCOptYZhX)
+
+## My process
+
+### Built with
+
+- Semantic HTML5 markup
+- CSS custom properties
+- BEM Methodology
+- Flexbox and CSS Grid
+- Mobile-first workflow
+
+## Author
+
+- Frontend Mentor - [@amansgz](https://www.frontendmentor.io/profile/amansgz)
+- Github - [@amansgz](https://github.com/amansgz)
