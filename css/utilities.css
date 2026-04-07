@@ -20,6 +20,10 @@
   padding-block: var(--spacing-300);
 }
 
+.pb-600 {
+  padding-block: var(--spacing-600);
+}
+
 /* === Layout === */
 .col {
   display: flex;
