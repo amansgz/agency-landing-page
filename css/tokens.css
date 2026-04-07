@@ -23,6 +23,8 @@
   --clr-bg-body: var(--clr-white);
   --clr-bg-button: var(--clr-yellow-500);
   --clr-bg-white: var(--clr-white);
+  --clr-bg-green: var(--clr-green-800);
+  --clr-bg-footer: var(--clr-green-500);
 
   --clr-text-primary: var(--clr-grey-950);
   --clr-text-secondary: var(--clr-grey-550);

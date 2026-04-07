@@ -30,6 +30,11 @@
   flex-direction: column;
 }
 
+.row {
+  display: flex;
+  align-items: center;
+}
+
 .flex-wrap-center {
   display: flex;
   justify-content: center;
