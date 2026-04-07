@@ -1,0 +1,34 @@
+/*  ================================
+    footer.css 
+    ================================ */
+
+.footer {
+  background-color: var(--clr-bg-footer);
+}
+
+.footer__logo {
+  inline-size: 10rem;
+  block-size: 3rem;
+  color: var(--clr-bg-green);
+}
+
+.footer__link {
+  color: var(--clr-text-green);
+  transition: color 0.2s ease;
+}
+
+.footer__social-icon {
+  inline-size: 1.3rem;
+  block-size: 1.3rem;
+  color: var(--clr-bg-green);
+}
+
+.footer__link:hover,
+.footer__link:focus-visible {
+  color: var(--clr-text-white);
+}
+
+.footer__social-link:hover .footer__social-icon,
+.footer__social-link:focus-visible .footer__social-icon {
+  color: var(--clr-text-white);
+}
