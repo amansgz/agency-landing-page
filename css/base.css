@@ -30,11 +30,13 @@ a {
 /* Responsive images */
 picture {
   display: block;
+  block-size: 100%;
 }
 
 img {
   max-inline-size: 100%;
-  block-size: auto;
+  block-size: 100%;
+
   display: block;
   object-fit: cover;
 }
