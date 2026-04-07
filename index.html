@@ -14,9 +14,60 @@
 
     <!-- CSS main styles -->
     <link rel="stylesheet" href="./css/main.css">
+
+    <!-- Script JS -->
+    <script src="./js/app.js" defer></script>
 </head>
 
 <body>
+
+    <header class="header  p-100">
+
+        <div class="container">
+
+            <nav class="primary-nav" id="nav">
+
+                <svg class="logo" aria-hidden="true">
+                    <use href="./assets/images/logo.svg#id-logo"></use>
+                </svg>
+
+                <!-- Mobile nav -->
+                <button class="toggle-btn" type="button" id="toggleBtn" aria-label="Menu">
+                    <svg class="icon-hamburger" aria-hidden="true">
+                        <use href="./assets/icons/icons-sprite.svg#id-hamburger"></use>
+                    </svg>
+                </button>
+
+                <ul class="menu">
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">
+                            About
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">
+                            Services
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link">
+                            Projects
+                        </a>
+                    </li>
+                    <li class="menu__item">
+                        <a href="#" class="menu__link  menu__link--cta">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+
+            </nav>
+
+        </div> <!-- Header container end -->
+
+    </header>
+
+
     <main>
 
         <!-- Hero start -->

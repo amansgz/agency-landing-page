@@ -8,6 +8,8 @@
   background-size: cover;
   background-position: center;
   min-block-size: 100dvh;
+
+  margin-block-start: -5rem;
 }
 
 .hero__content {

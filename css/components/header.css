@@ -1,0 +1,143 @@
+/*-------------------------- *\
+  # HEADER-NAVIGATION
+
+  Mobile:
+  - top right corner button hamburger 
+  - toggle btn displays menu using position absolute 
+  - navigation menu with shape triangle using pseudoelement ::after
+  - Menu has link btn cta 
+  - Js classes for show/hide menu using opacity
+
+  Tablet / Desktop:
+  - Row flex menu nav
+  - Media queries to hide mobile nav and show desktop nav
+  - Hover / Focus states for links
+\*---------------------------*/
+
+.header {
+  background-color: transparent;
+}
+
+.primary-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  position: relative; /* for menu and shape triangle*/
+}
+
+.logo {
+  inline-size: 8rem;
+  block-size: 3rem;
+  color: var(--clr-text-white);
+}
+
+/* Mobile Menu */
+.toggle-btn {
+  border: none;
+  background-color: transparent;
+}
+
+.icon-hamburger {
+  inline-size: 1.3rem;
+  block-size: 1.3rem;
+  color: var(--clr-text-white);
+}
+
+.menu {
+  position: absolute;
+  inset-block-start: 0;
+  transform: translateY(30%);
+
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-200);
+
+  inline-size: 100%;
+  padding: var(--spacing-200);
+  transition: opacity 0.2s ease;
+}
+
+/* shape triangle for top right corner menu*/
+.menu::after {
+  content: "";
+  position: absolute;
+  inset-block-start: -8%;
+  inset-inline-end: 0%;
+
+  inline-size: 0;
+  block-size: 0;
+
+  border-left: 24px solid transparent;
+  border-right: 0px solid transparent;
+  border-bottom: 24px solid var(--clr-border-white);
+}
+
+.menu__link {
+  color: var(--clr-text-secondary);
+}
+
+.menu__link--cta {
+  padding: 0.7em 1.6em;
+  border-radius: var(--radius-lg);
+  font-family: var(--ff-heading);
+  text-transform: uppercase;
+  color: var(--clr-text-primary);
+  background-color: var(--clr-bg-button);
+}
+
+/* Classes for JavaScript */
+.primary-nav.active .icon-hamburger {
+  opacity: 0.6;
+}
+
+.primary-nav.active .menu {
+  display: flex;
+  background-color: var(--clr-bg-white);
+}
+
+/* Media Queries */
+
+@media (min-width: 48rem) {
+  .toggle-btn,
+  .menu::after {
+    display: none;
+  }
+
+  .menu {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0;
+    background-color: transparent;
+  }
+
+  .menu__link {
+    color: var(--clr-text-white);
+    transition: opacity 0.2s ease;
+  }
+
+  .menu__link:hover,
+  .menu__link:focus-visible {
+    opacity: 0.8;
+  }
+
+  .menu__link--cta {
+    background-color: var(--clr-bg-white);
+    color: var(--clr-text-primary);
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .menu__link--cta:hover,
+  .menu__link--cta:focus-visible {
+    background-color: var(--clr-bg-blue);
+    color: var(--clr-text-white);
+    opacity: 1; /* for menu__link:hover */
+  }
+}
