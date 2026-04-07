@@ -3,12 +3,12 @@
     ================================ */
 
 .service__title {
-  inline-size: 12ch;
+  max-inline-size: 12ch;
   text-align: center;
 }
 
 .service__text {
-  inline-size: 32ch;
+  max-inline-size: 32ch;
   text-align: center;
 }
 
@@ -19,11 +19,11 @@
   }
 
   .service__title {
-    inline-size: 15ch;
+    max-inline-size: 15ch;
   }
 
   .service__text {
-    inline-size: 44ch;
+    max-inline-size: 44ch;
   }
 }
 
