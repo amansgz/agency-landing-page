@@ -14,6 +14,7 @@
 /* 4. COMPONENTS - BEM blocks */
 @import "components/services.css";
 @import "components/testimonials.css";
+@import "components/gallery.css";
 
 /* 5. UTILITIES - Helper classes */
 @import "utilities.css";

@@ -1,0 +1,14 @@
+/*  ================================
+    gallery.css 
+    ================================ */
+
+.grid-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 48rem) {
+  .grid-gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
